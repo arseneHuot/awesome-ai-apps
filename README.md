@@ -113,6 +113,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[DALL·E](https://openai.com/dall-e-3/)**: OpenAI's text-to-image model for realistic images from descriptions.
 - **[EmptyRoom AI](https://emptyroomai.com/)**: AI virtual staging for real estate listing photos at $4 per room with free restages.
 - **[FLUX](https://blackforestlabs.ai/)**: High-quality open text-to-image models from the original Stable Diffusion team.
+- **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)**: Upload a photo of your room to get public-domain paintings, sizes, frames and gallery-wall layouts suggested to scale, then order them printed and framed.
 - **[Ideogram](https://ideogram.ai/)**: Text-to-image that excels at accurately rendering text within images.
 - **[Krea](https://www.krea.ai/)**: Real-time image generation and editing with strong style control.
 - **[Leonardo AI](https://leonardo.ai/)**: Production-grade image generation with custom models.
